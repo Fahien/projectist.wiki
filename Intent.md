@@ -2,7 +2,7 @@
   <p>Un Intent è un messaggio utilizzato per richiedere un'azione da un'altra componente. Vi sono 3 casi d'uso fondamentali:</p>
   <ul>
     <li>Avviare un'activity;</li>
-    <li>Abbiare un service;</li>
+    <li>Avviare un service;</li>
     <li>Consegnare un messaggio di broadcast.</li>
   </ul>
   <h2 id="sigil_toc_id_9">Tipi di Intent</h2>
