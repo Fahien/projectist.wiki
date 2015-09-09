@@ -10,7 +10,7 @@
     <li><b>Stopped</b>: l'attività è completamente oscurata da un'altra attività. È comunque ancora viva, ma può essere chiusa dal sistema nel caso servisse memoria.</li>
   </ul>
 
-  <p><img alt="activitylifecycle" src="../Images/activitylifecycle.png" /></p>
+  <p><img alt="activitylifecycle" src="http://developer.android.com/images/activity_lifecycle.png" /></p>
 
   <h2 id="sigil_toc_id_10">Salvare lo stato di un'Activity</h2>
 
