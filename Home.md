@@ -1,3 +1,15 @@
-# Appunti di Android Mobile Programming
+# Android Mobile Programming
 
-* Managing Projects
+* [Managing Projects](/Fahien/projectist/wiki/Managing-Projects)
+* [Localization](/Fahien/projectist/wiki/Localization)
+* [Testing](/Fahien/projectist/wiki/Testing)
+* [Layout](/Fahien/projectist/wiki/Layout)
+* [Widget](/Fahien/projectist/wiki/Widget)
+* [Intent](/Fahien/projectist/wiki/Intent)
+* [Activities](/Fahien/projectist/wiki/Activities)
+* [Fragments](/Fahien/projectist/wiki/Fragments)
+* [Permissions](/Fahien/projectist/wiki/Permissions)
+* [Threads](/Fahien/projectist/wiki/Threads)
+* [Storage Options](/Fahien/projectist/wiki/Storage-Options)
+* [Animation](/Fahien/projectist/wiki/Animation)
+* [Density Independence](/Fahien/projectist/wiki/Density-Independence)
